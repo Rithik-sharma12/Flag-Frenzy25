@@ -1,0 +1,16 @@
+# NOTE: This represents a compiled binary file
+# In a real CTF, this would be an actual compiled executable
+# 
+# To create the real binary:
+# gcc -o suspicious_binary source.c
+#
+# The binary would contain strings that can be extracted with:
+# strings suspicious_binary
+#
+# Expected strings in the binary:
+# - "flag{str1ng_4n4lys1s_3xp3rt}"
+# - "ZmxhZ3tzdHIxbmdfNG40bHlzMXNfM3hwM3J0fQ=="
+# - "Welcome to the secret program!"
+# - "Nothing to see here, move along..."
+#
+# The flag is: flag{str1ng_4n4lys1s_3xp3rt}

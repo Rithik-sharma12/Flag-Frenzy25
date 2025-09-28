@@ -1,0 +1,11 @@
+This is not actually an image file!
+
+The flag is hidden below:
+
+flag{f1l3_1nsp3ct10n_m4st3r}
+
+But you need to use the right tools to find it.
+Try using:
+- file command to check the real file type
+- strings command to search for readable text
+- hexdump to examine the raw bytes

@@ -1,0 +1,40 @@
+/* Admin Back Navigation CSS */
+.admin-back-nav {
+    position: fixed;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    z-index: 1000;
+    background: rgba(255,107,53,0.9);
+    border-radius: 50px;
+    padding: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255,107,53,0.3);
+}
+
+.admin-back-nav:hover {
+    background: rgba(255,107,53,1);
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(255,107,53,0.5);
+}
+
+.admin-back-nav a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .admin-back-nav {
+        left: 10px;
+        padding: 12px;
+    }
+    .admin-back-nav a {
+        font-size: 14px;
+    }
+}

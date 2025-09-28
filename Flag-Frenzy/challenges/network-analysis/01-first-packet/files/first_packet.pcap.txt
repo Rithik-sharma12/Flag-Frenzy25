@@ -1,0 +1,14 @@
+# NOTE: This is a placeholder for the actual PCAP file
+# In a real CTF, you would create an actual packet capture file
+# containing network traffic with the flag embedded in packet data
+
+# To create this file, you would:
+# 1. Generate network traffic containing the flag
+# 2. Capture it using tcpdump or Wireshark
+# 3. Save as first_packet.pcap
+
+# Example command to search for flag in real PCAP:
+# strings first_packet.pcap | grep flag
+# tshark -r first_packet.pcap -Y "data contains flag"
+
+# The flag would be: flag{f1rst_p4ck3t_4n4lys1s}
